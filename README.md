@@ -15,7 +15,8 @@ The portfolio presents each project in context—what it aims to accomplish, the
 
 | Project | Description |
 | --- | --- |
-| [Philippine Traffic Sign Detection](https://github.com/chiaseedss/philippine-traffic-sign-detection) | Detects and recognizes five Philippine traffic-sign classes using YOLOv8n, with validation and external-test evaluation. |
+
+| [Vision-Based Autonomous 4WD Traffic-Sign-Following Robot](https://github.com/chiaseedss/philippine-traffic-sign-detection) | Detects five Philippine traffic-sign classes in real time via ESP32-CAM and YOLOv8n to control a 4WD robot. |
 | [Fish Classification and Image Resolution Study](https://github.com/chiaseedss/fish-classification-resolution-study) | Examines nine-class fish classification using a dense neural network and compares the effects of input image resolution. |
 | [Image Compression and Quality Retention](https://github.com/chiaseedss/image-compression-quality-study) | Compares JPEG, WebP, and PNG using file size, encoding time, PSNR, and SSIM to study quality–efficiency trade-offs. |
 | [Coin Image Preprocessing](https://github.com/chiaseedss/coin-image-preprocessing) | Demonstrates filtering, sharpening, Sobel edge detection, and thresholding to enhance coin boundaries. |
